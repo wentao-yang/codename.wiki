@@ -15,3 +15,5 @@ Finally, we can run the application!
 ```
 > npm start
 ```
+
+That's it! Head over to ```localhost:3000``` to view the application!
