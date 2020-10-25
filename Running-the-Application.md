@@ -15,9 +15,3 @@ Finally, we can run the application!
 ```
 > npm start
 ```
-
-Or in production settings:
-
-```
-> npm run build
-```
