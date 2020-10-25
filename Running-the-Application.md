@@ -19,5 +19,5 @@ Finally, we can run the application!
 Or in production settings:
 
 ```
-> yarn build
+> npm run build
 ```
